@@ -1,6 +1,8 @@
-## 下载/download
+## CDN
 
-[cdn:http://www.sgtcloud.cn/dist/sgtcloud-html5-sdk.2.0.0.min.js](http://www.sgtcloud.cn/dist/sgtcloud-html5-sdk.2.0.0.min.js)
+[http://www.sgtcloud.cn/dist/sgtcloud-html5-sdk.2.0.0.min.js](http://www.sgtcloud.cn/dist/sgtcloud-html5-sdk.2.0.0.min.js)
+
+## 下载/download
 
 [latest-release](https://github.com/sgtcloud/sgtcloud-html5-sdk/releases)
 
