@@ -1,4 +1,4 @@
-## sdk下载/sdk download
+## 下载/download
 
 [release](https://github.com/sgtcloud/sgtcloud-html5-sdk/releases)
 
