@@ -1,6 +1,7 @@
 ## 下载/download
 
-[release](https://github.com/sgtcloud/sgtcloud-html5-sdk/releases)
+[cdn:http://www.sgtcloud.cn/dist/sgtcloud-html5-sdk.2.0.0.min.js](http://www.sgtcloud.cn/dist/sgtcloud-html5-sdk.2.0.0.min.js)
+[latest-release](https://github.com/sgtcloud/sgtcloud-html5-sdk/releases)
 
 ## 文档/documents
 
