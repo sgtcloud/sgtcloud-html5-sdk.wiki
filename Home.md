@@ -11,5 +11,5 @@
 ## 教程/tutorial
 [5分钟搭建一个排行榜](http://www.sgtcloud.cn/tutorials)
 
-## 云盘/cloud
-[百度网盘](http://pan.baidu.com/s/19tXYV#dir/path=%252FSGT%252F%25E5%25AE%25A2%25E6%2588%25B7%25E7%25AB%25AFsdk%25E4%25B8%258B%25E8%25BD%25BD)
+## 百度网盘/cloud
+[下载链接](http://pan.baidu.com/s/1nts29LJ)
